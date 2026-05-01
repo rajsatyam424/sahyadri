@@ -1,66 +1,68 @@
-# The 18 Biosphere Reserves: A Love Story
+# The 18 Biosphere Reserves: A Tragic Love Story
 
-## Part I — The Beginning
+## Part I — The Meeting
 
-Priya never wanted to be posted in the Great Rann of Kutch. She was an ICS officer, freshly trained, and they sent her to a white salt desert that stretched 12,454 square kilometers — the largest biosphere reserve in India. No trees. No water. Just the Indian wild ass running across an endless horizon like a ghost.
+Arjun first saw her at the Great Rann of Kutch, the largest biosphere reserve in India — 12,454 square kilometers of white salt desert stretching into nothing. He was a wildlife photographer chasing the Indian wild ass. She was a forest officer, posted to the most godforsaken corner of Gujarat, and she looked at him like he was a trespasser.
 
-Her neighbour was Arjun, a wildlife photographer with a five-year obsession: photographing the snow leopard. He'd failed so far. He was cranky, loud, and left his camera gear all over the common balcony.
+"The name's Priya," she said, not offering a hand.
 
-"Stay away from my territory," she said on day one.
+"Arjun."
 
-He smiled — a slow, infuriating smile. "The ass doesn't bite, officer. I do."
+"Don't interfere with my work."
 
----
-
-Their first real assignment together was in the Nilgiris — India's very first biosphere reserve, designated in 1986 and later added to UNESCO's network in 2000. It sprawled across three states: Tamil Nadu, Kerala, and Karnataka, 5,520 square kilometers of Western Ghats mist and shola forests. She was there to study human-wildlife conflict. He was there to photograph the Nilgiri tahr and the lion-tailed macaque.
-
-"You know," he said one morning, pointing at a tahr balancing on a cliff edge, "that animal lives right on the edge. One wrong step..."
-
-"Like me agreeing to share a jeep with you."
-
-"Exactly." He didn't take his eyes off the tahr.
-
-She felt something — maybe the altitude, maybe the way the morning light caught his face. The Western Ghats were 5,520 square kilometers of green chaos, and somehow everything in them pointed toward him.
+She turned and walked into the salt desert. He watched her until she became a speck. The Rann was 12,454 square kilometers of emptiness, and somehow she filled every inch of it.
 
 ---
 
-They went to the Sundarbans next, the world's largest delta, designated in 1989 and added to UNESCO in 2001. Mangroves breathing like lungs, 9,630 square kilometers of river and swamp and the Royal Bengal tiger moving through it like a god.
+Their first assignment together was the Nilgiris — India's first biosphere reserve, designated in 1986, added to UNESCO in 2000. Three states: Tamil Nadu, Kerala, Karnataka. 5,520 square kilometers of Western Ghats, shola forests, and mist that never lifted.
 
-The boat was too small for two. A tiger had been sighted on the eastern bank.
+She was mapping human-wildlife conflict. He was photographing the Nilgiri tahr and the lion-tailed macaque.
 
-"Get inside," he said.
+"Stay close," she said. "There are elephants."
 
-"Don't tell me what to do."
+"You're worried about me."
 
-"Priya, the *tiger* is telling you what to do. I'm just translating."
+"I'm worried about paperwork if you die."
 
-A roar echoed through the mangroves. She dove into the boat. He rowed for an hour in silence, and when they reached safety he said, "Your face when you ran — I'm going to remember that forever."
+He smiled. That smile would be the death of her.
 
-She hated him. She didn't hate him. The Sundarbans delta felt like a single heartbeat, and she was terrified it was beating for him.
+---
+
+Sundarbans came next. Designated 1989, UNESCO 2001. The world's largest delta, 9,630 square kilometers of mangroves where the Royal Bengal tiger swam between islands like a god.
+
+Their boat capsized. A tiger had been seen on the eastern bank. He dragged her onto a mudflat.
+
+"You saved my life," she said, coughing up water.
+
+"I'm not done annoying you yet."
+
+She laughed. The mud was cold. The tiger was watching from the mangroves. She didn't care.
 
 ---
 
 ## Part II — The Falling
 
-The Gulf of Mannar was where everything changed. Twenty-one islands scattered like pearls, 10,500 square kilometers of coral reefs and seagrass meadows where the dugong swam — designated in 1989, UNESCO in 2001.
+Gulf of Mannar, 1989 domestic, UNESCO 2001. Twenty-one islands, 10,500 square kilometers of coral reefs, seagrass meadows, and the endangered dugong.
 
-He proposed a night dive to photograph bioluminescent plankton. She said no. He went anyway. The coast guard called her at 2 AM — a boat had capsized.
+He proposed a night dive to photograph bioluminescence. She said no. He went anyway.
 
-She found him on a rock, shivering, holding his camera above his head like a sacred text.
+The coast guard called at 2 AM.
 
-"I lost the dugong shots," he whispered.
+She found him on a rock, shivering, holding his camera above his head like a prayer. "I lost the dugong shots," he whispered.
 
 She wrapped her blanket around him. "You're an idiot."
 
 "I know."
 
-"But you're *my* idiot."
+"But you're my idiot."
 
-Their first kiss happened under a fishing boat's lantern, Gulf of Mannar, 2001.
+Under a fishing boat's lantern, in a sea that glowed with microscopic life, she kissed him. It tasted like salt and survival.
 
 ---
 
-In Nanda Devi, 5,860 square kilometers of Western Himalayas, she wore a saree for a village ceremony and he couldn't stop staring.
+Nanda Devi, 1988 domestic, UNESCO 2004. 5,860 square kilometers of Western Himalayas. Snow leopard territory.
+
+She wore a saree for a village ceremony on the outskirts of the reserve. He couldn't stop staring.
 
 "You're looking at me like I'm a rare species."
 
@@ -68,43 +70,51 @@ In Nanda Devi, 5,860 square kilometers of Western Himalayas, she wore a saree fo
 
 "Did you just say that to a snow leopard?"
 
-"No, I said it to *you*. The snow leopard's behind you. Don't move."
+He pointed behind her. "No, I said it to you. The snow leopard's behind you. Don't move."
 
-She screamed. He laughed. The leopard disappeared into the mist. Designated domestically in 1988, added to UNESCO in 2004, Nanda Devi was named after a goddess — and he was starting to worship her.
+She screamed. He laughed. The leopard melted into the mist.
+
+"Snow leopards are called ghosts of the mountains," he said later. "Because you see them once, and then they're gone forever."
+
+She didn't know he was talking about himself.
 
 ---
 
-Nokrek, 820 square kilometers — the smallest of them all — was where they separated for the first time. Designated in 1988, UNESCO in 2009. The red panda's home in the West Garo Hills of Meghalaya. He went to track the panda; she went to study the indigenous communities.
+Nokrek, 1988 domestic, UNESCO 2009. The smallest biosphere reserve — just 820 square kilometers in Meghalaya's West Garo Hills. The red panda's home.
 
-"No calls for a month," she said.
+She was transferred. He wasn't.
 
-"Weekly letters?" he asked.
+"One month without calls," she said.
+
+"Write to me."
 
 "Pigeons are faster than your writing."
 
-But she wrote. Every day. Hidden in her journal. The smallest biosphere reserve held the biggest absence.
+But she wrote. Every single day. Letters about the red pandas, about the mist, about how 820 square kilometers felt infinite when you were waiting. He never got them. She found them later, undelivered, in a dead letter office.
 
 ---
 
-Great Nicobar — 885 square kilometers of Andaman and Nicobar Islands, designated in 1989, UNESCO in 2013. Saltwater crocodile territory.
+Great Nicobar, 1989 domestic, UNESCO 2013. 885 square kilometers of Andaman and Nicobar Islands. Saltwater crocodile territory.
 
-She got dengue.
+She got dengue. He swam through crocodile-infested water to reach the medical post and bring her medicine.
 
-He swam through crocodile-infested waters — actually *swam* — to reach the medical post and get her medicine.
+"Are you insane?" she said, feverish, when he returned bleeding from coral cuts.
 
-"Are you insane?" she said, feverish, when he returned soaked and bleeding from coral cuts.
+"There's a saltwater croc out there named Bruce. He's not my friend anymore."
 
-"There's a croc out there named Bruce. He's not my friend anymore."
+She laughed. Then she cried. She didn't know why.
 
-She laughed for the first time in two weeks. The saltwater crocodile, the largest living reptile, had nothing on this man.
+"The saltwater crocodile is the largest living reptile," he said, bandaging his arm. "And I'm the stupidest living human."
+
+She held his hand. She didn't let go for three days.
 
 ---
 
 ## Part III — The Building
 
-Simlipal was where they almost became parents. Designated in 1994, UNESCO in 2009, 4,374 square kilometers of moist deciduous forest in Odisha's Mayurbhanj district. The gaur, the Royal Bengal tiger, the Asian elephant.
+Simlipal, 1994 domestic, UNESCO 2009. 4,374 square kilometers of moist deciduous forest in Odisha's Mayurbhanj district. Gaur, Royal Bengal tiger, Asian elephant.
 
-She was pregnant. They didn't know yet. But at Simlipal, she couldn't stop crying at sunsets.
+She was pregnant. She didn't know yet. But at Simlipal, she couldn't stop crying.
 
 "Are you okay?"
 
@@ -114,13 +124,15 @@ She was pregnant. They didn't know yet. But at Simlipal, she couldn't stop cryin
 
 "Shut up."
 
-But he was right. Something was changing in her. Four thousand square kilometers of Deccan Peninsula couldn't hide it.
+She found out a week later. She was going to be a mother. She didn't tell him. She wanted to surprise him at Manas.
+
+She never got the chance.
 
 ---
 
-They got married near Manas, a biosphere reserve that is somehow everything at once — a National Park, a Tiger Reserve, a UNESCO World Heritage Site — but **not** a UNESCO Biosphere Reserve. Designated domestically in 1989, 2,837 square kilometers of Assam's Eastern Hills. The pygmy hog, the golden langur, the Assam roofed turtle, the hispid hare.
+Manas, 1989 domestic, NOT a UNESCO Biosphere Reserve (but it is a National Park, a Tiger Reserve, and a UNESCO World Heritage Site — UPSC trap). 2,837 square kilometers of Assam's Eastern Hills. Pygmy hog, golden langur, Assam roofed turtle, hispid hare.
 
-She wore red. He wore the same dhoti he'd worn at every important moment. An elephant blessed them.
+They got married in a small temple near the reserve. She wore red. He wore a wrinkled shirt. An elephant blessed them.
 
 "Till death do us part?"
 
@@ -128,35 +140,43 @@ She wore red. He wore the same dhoti he'd worn at every important moment. An ele
 
 "Till the pygmy hog goes extinct — oh wait, that's already endangered. Quicker."
 
-She hit him. He kissed her forehead.
+She hit him. He kissed her forehead. The elephant trumpeted.
+
+She had never been happier.
 
 ---
 
-Pachmarhi, 4,981 square kilometers of Madhya Pradesh's semi-arid forest — designated 1999, UNESCO 2009. The giant squirrel and the flying squirrel.
+Pachmarhi, 1999 domestic, UNESCO 2009. 4,981 square kilometers of Madhya Pradesh's semi-arid forest. The giant squirrel and the flying squirrel.
 
-A year into marriage. She got transferred to Delhi. He stayed in the field.
+She got transferred to Delhi. He stayed in the field.
 
 "How can you love someone you barely see?" she cried on the phone.
 
 "Because every time I see you, I remember why I love you. Four thousand nine hundred and eighty-one square kilometers of separation can't change that."
 
-He flew to Delhi. She was at the airport holding a placard: "GIANT SQUIRREL LOVES YOU." He cried.
+He flew to Delhi. She was at the airport with a placard that said "GIANT SQUIRREL LOVES YOU." He cried.
 
 ---
 
-Khangchendzonga, 2,620 square kilometers in Sikkim — designated 2000, UNESCO 2018 — named after the third-highest peak in the world. Snow leopard, red panda.
+Khangchendzonga, 2000 domestic, UNESCO 2018. 2,620 square kilometers in Sikkim. Named after the third-highest peak in the world. Snow leopard, red panda.
 
-His photo of the snow leopard won National Geographic's Wildlife Photographer of the Year. The ceremony was in Gangtok.
+His photo of a snow leopard won National Geographic's Wildlife Photographer of the Year. The ceremony was in Gangtok.
 
 "This is the highest point of my career," he said on stage.
 
-"It's the third-highest peak in the world, actually," she whispered from the audience. Everyone laughed. He didn't care. She was right.
+"It's the third-highest peak in the world, actually," she whispered from the audience.
+
+Everyone laughed. He didn't care. She was right.
+
+That night, in their hotel room, she told him about the baby.
+
+He cried. She cried. They didn't sleep.
 
 ---
 
 ## Part IV — The Breaking
 
-Dibru-Saikhowa, 765 square kilometers in Assam's Dibrugarh and Tinsukia districts. Designated 1997, never made it to UNESCO. The white-winged wood duck, the water buffalo, the black-breasted parrotbill.
+Dibru-Saikhowa, 1997 domestic, never UNESCO. 765 square kilometers in Assam's Dibrugarh and Tinsukia districts. White-winged wood duck, water buffalo, black-breasted parrotbill.
 
 Her father died.
 
@@ -168,162 +188,156 @@ Finally: "I brought your favorite chai."
 
 "It's not food. It's chai. Different thing."
 
-She sipped it. The white-winged wood duck flew past. She smiled for the first time in a week.
+She sipped it. The white-winged wood duck flew past — the state bird of Assam, graceful and rare. She smiled for the first time in a week.
+
+"I can't do this without you," she said.
+
+"You don't have to."
 
 ---
 
-Dihang-Dibang, 5,112 square kilometers of Arunachal Pradesh's Eastern Himalayas. Designated 1998, never UNESCO. The Mishmi takin, the musk deer.
+Dihang-Dibang, 1998 domestic, never UNESCO. 5,112 square kilometers of Arunachal Pradesh's Eastern Himalayas. Mishmi takin, musk deer.
 
-His chopper crashed in Siang. She got the news while she was in the field. He was alive but critical. Twelve hours through mountain roads. Five thousand one hundred and twelve kilometers of Eastern Himalayas, and every one of them felt like a betrayal.
+He had to go. One last assignment. Dihang-Dibang, to photograph the Mishmi takin — the state animal of Arunachal. She begged him not to.
 
-When she reached the hospital, he was awake. First thing he said:
+"One last trip," he said. "Then I'm done. I'll be a full-time father. I promise."
 
-"Did you see the Mishmi takin? It's beautiful."
+"I've heard that before."
 
-"Screw the takin. Are you okay?"
+"This time I mean it."
 
-"I am now."
-
----
-
-## Part V — The Healing
-
-Agasthyamalai, 3,500 square kilometers straddling Kerala and Tamil Nadu. Designated 2001, UNESCO 2016. The Nilgiri tahr, the Bengal tiger, the Asian elephant.
-
-He recovered. She took leave. They went together — their first real vacation in three years.
-
-"Remember Nilgiri? Where we first met?"
-
-"Yes."
-
-"This feels like Nilgiri but more... mature."
-
-"We're older. The forest is older. Agasthyamalai was UNESCO-designated in 2016, Nilgiri in 2000. Sixteen years apart — just like us."
-
-"Did you just use UNESCO designation years for a marriage metaphor?"
-
-"Yes."
-
-"I love you."
+He kissed her belly. "I'll be back before you know it."
 
 ---
 
-Achanakmar-Amarkantak, 3,835 square kilometers in the Maikal Hills of Madhya Pradesh and Chhattisgarh. Designated 2005, UNESCO 2012. The four-horned antelope, the Indian wild dog, the sarus crane, the white-rumped vulture.
+The chopper crashed in Siang.
 
-His photo exhibition sold out. He made enough money to buy her a house — in Amarkantak, where the Narmada river originates.
+She got the call at 3 AM. A single-engine helicopter. Bad weather. The Eastern Himalayas. No survivors.
 
-"The Narmada starts here," he said.
+She didn't scream. She didn't cry. She just sat on the bed, holding her belly, staring at the wall.
+
+Five thousand one hundred and twelve square kilometers of Arunachal Pradesh, and it had swallowed him whole.
+
+---
+
+## Part V — After
+
+Agasthyamalai, 2001 domestic, UNESCO 2016. 3,500 square kilometers straddling Kerala and Tamil Nadu. Nilgiri tahr, Bengal tiger, Asian elephant.
+
+She went alone. Their first vacation was supposed to be together.
+
+"Remember Nilgiri?" she whispered to no one. "Where we first met?"
+
+There was no answer.
+
+Agasthyamalai was UNESCO-designated in 2016, Nilgiri in 2000. Sixteen years apart. That's how long they'd known each other. Sixteen years. And now she was alone in a forest that looked exactly like the one where they'd fallen in love.
+
+She sat under a tree and cried until there was nothing left.
+
+---
+
+Achanakmar-Amarkantak, 2005 domestic, UNESCO 2012. 3,835 square kilometers in the Maikal Hills of Madhya Pradesh and Chhattisgarh. Four-horned antelope, Indian wild dog, sarus crane, white-rumped vulture.
+
+His posthumous exhibition sold out. She used the money to buy a house in Amarkantak, where the Narmada river originates.
+
+"The Narmada starts here," he'd said once, pointing at a holy pond.
 
 "Clean water, clean start."
 
-She was pregnant again.
-
-"We need a bigger house."
-
-"Three thousand eight hundred square kilometers not enough for you?"
-
-"It's a BR, not a house."
-
-"Fine. I'll build you one."
+She stood at the Narmada's source. She couldn't cry anymore. She was dry.
 
 ---
 
-Seshachalam Hills, 4,755 square kilometers in Andhra Pradesh's Eastern Ghats. Designated 2010, never UNESCO. The slender loris.
+Seshachalam Hills, 2010 domestic, never UNESCO. 4,755 square kilometers in Andhra Pradesh's Eastern Ghats. Slender loris.
 
-Their first son was born. A chubby, dark-eyed baby.
+Her son was born. A chubby, dark-eyed baby. She named him Sesha.
 
-"I want to name him Sesha. After Seshachalam."
+"He's named after the Seshachalam Hills," she told the nurse. "Where the slender loris lives. His father would have loved that."
 
-"That's... weird."
+She held Sesha and thought of Arjun. He would never hold his son. He would never teach him about the snow leopard. He would never embarrass him with terrible jokes.
 
-"Imagine: 'Sesha, named after the Seshachalam Hills, where the slender loris lives.' It's poetic."
-
-"He's going to get bullied."
-
-"He's going to be a BR enthusiast. Like his father."
+She cried for the first time in months. The baby cried with her.
 
 ---
 
-## Part VI — The Ending
+Panna, 2011 domestic, UNESCO 2020. 2,998 square kilometers of Madhya Pradesh's moist deciduous forest. Bengal tiger, chinkara, nilgai, sambar deer, sloth bear.
 
-Panna, 2,998 square kilometers of Madhya Pradesh's moist deciduous forests. Designated 2011, UNESCO 2020. The Bengal tiger, the chinkara, the nilgai, the sambar deer, the sloth bear.
+She went back to Panna, where he had planned to propose again. She found the spot — a clearing where a chinkara had watched them.
 
-Twenty years after their first kiss in the Gulf of Mannar, he proposed again. On his knees, in the Panna forest, with a chinkara watching.
+She knelt where he would have knelt. She took out the ring she'd found in his camera bag.
 
-"I already married you, you idiot."
+"Twenty years after our first kiss in the Gulf of Mannar," she said to the empty forest. "You were going to ask me again."
 
-"Marriage is paperwork. Proposing is forever."
+The chinkara watched. The forest was silent.
 
-She said yes. Again.
-
----
-
-Cold Desert, 7,770 square kilometers of Himachal Pradesh's Spiti Valley. Designated domestically in 2009, added to UNESCO's network in 2025 — the most recent Indian addition. The snow leopard's last stronghold.
-
-She was sixty. He was sixty-two. Their children were grown.
-
-"One last trip," he said. "Cold Desert. The newest UNESCO BR. Added in 2025."
-
-"Seven thousand seven hundred and seventy square kilometers of snow and ice? At our age?"
-
-"We survived twenty-three years of biosphere reserves. A little cold won't kill us."
-
-They went to Pin Valley National Park. To Chandratal and Sarchu and the Kibber Wildlife Sanctuary. She saw her first snow leopard in the wild — forty years after she'd seen her first tiger in the Sundarbans.
-
-"You're still beautiful," he said, snow in his grey hair.
-
-"You're still making terrible jokes."
-
-"I'm still in love with you."
-
-"I know."
+She put the ring on her finger. It didn't fit. It was his. He'd been carrying it for twenty years.
 
 ---
 
-## Epilogue
+## Part VI — The End
 
-When she died — much later, at an old age, surrounded by photographs and maps — her children found a journal.
+Cold Desert, 2009 domestic, UNESCO 2025 — the most recent addition to the World Network. 7,770 square kilometers of Himachal Pradesh's Spiti Valley. Snow leopard's last stronghold in India.
 
-On the first page: *"Nilgiri, 1986. We met here. Three states, 5,520 square kilometers, one heart."*
+She was sixty. Her son was grown.
 
-On the last page, in handwriting that had grown shaky: *"Cold Desert, 2025. Our last trip. The snow leopard didn't show. He did. Always."*
+"One last trip," she told Sesha. "Cold Desert. The newest UNESCO BR. Added in 2025."
 
-And on the inside cover, in his writing:
+"Seven thousand seven hundred and seventy square kilometers of snow and ice? At your age?"
 
-*"Eighteen biosphere reserves. Thirteen in the UNESCO network. One love. — Arjun."*
+"Your father was supposed to take me here. We survived twenty-three years of biosphere reserves. I'm not letting a little cold stop me."
 
-**THE END**
+She went to Pin Valley National Park. To Chandratal and Sarchu and the Kibber Wildlife Sanctuary.
+
+On the last day, she saw a snow leopard.
+
+It was standing on a ridge, looking at her with yellow eyes. The ghost of the mountains.
+
+She remembered what he'd said, forty years ago in Nanda Devi: "You see them once, and then they're gone forever."
+
+"You're still beautiful," she whispered.
+
+The snow leopard turned and disappeared into the mist.
+
+---
+
+When she died — ten years later, in a small house in Amarkantak — Sesha found a journal.
+
+The first page: *"Nilgiri, 1986. We met here. Three states, 5,520 square kilometers, one heart."*
+
+The last page: *"Cold Desert, 2025. Our last trip. The snow leopard didn't show. Wait — it did. Just like you always did. — P"*
+
+And tucked in the back, a photograph. Arjun, young and stupid and grinning, holding his camera in the Sundarbans. On the back, in faded ink:
+
+*"Eighteen biosphere reserves. Thirteen in the UNESCO network. One love. See you soon."*
+
+Sesha sat on the floor and held the photograph until his tears blurred his father's face.
 
 ---
 
 ## Appendix: Quick Reference
 
-### The 18 Biosphere Reserves
+| # | Name | Domestic | UNESCO | Location | Key Fauna | Story Beat |
+|---|------|----------|--------|----------|-----------|------------|
+| 1 | **Nilgiri** | 1986 | 2000 | TN, Kerala, Karnataka | Nilgiri tahr, lion-tailed macaque | **They met** |
+| 2 | **Nanda Devi** | 1988 | 2004 | Uttarakhand | Snow leopard, Himalayan black bear | "Ghost of the mountains" line |
+| 3 | **Nokrek** | 1988 | 2009 | Meghalaya | Red panda | **Letters never delivered** |
+| 4 | **Gulf of Mannar** | 1989 | 2001 | Tamil Nadu | Dugong | **First kiss** |
+| 5 | **Sundarbans** | 1989 | 2001 | West Bengal | Royal Bengal tiger | Boat capsized |
+| 6 | **Manas** | 1989 | ✗ | Assam | Pygmy hog, golden langur | Wedding — **also National Park, WH Site** |
+| 7 | **Great Nicobar** | 1989 | 2013 | A&N Islands | Saltwater crocodile | He swam through crocs |
+| 8 | **Dibru-Saikhowa** | 1997 | ✗ | Assam | White-winged wood duck | Her father died |
+| 9 | **Dihang-Dibang** | 1998 | ✗ | Arunachal Pradesh | Mishmi takin, musk deer | **He died — chopper crash** |
+| 10 | **Simlipal** | 1994 | 2009 | Odisha | Gaur, tiger, elephant | She was pregnant |
+| 11 | **Pachmarhi** | 1999 | 2009 | Madhya Pradesh | Giant squirrel, flying squirrel | "Giant Squirrel Loves You" |
+| 12 | **Khangchendzonga** | 2000 | 2018 | Sikkim | Snow leopard, red panda | He won NatGeo — **3rd highest peak** |
+| 13 | **Agasthyamalai** | 2001 | 2016 | Kerala, TN | Nilgiri tahr, tiger | She went alone |
+| 14 | **Achanakmar-Amarkantak** | 2005 | 2012 | MP, Chhattisgarh | Four-horned antelope, dhole | She bought the house |
+| 15 | **Seshachalam Hills** | 2010 | ✗ | Andhra Pradesh | Slender loris | Son named Sesha |
+| 16 | **Panna** | 2011 | 2020 | Madhya Pradesh | Tiger, chinkara, sloth bear | She found the ring |
+| 17 | **Cold Desert** | 2009 | **2025** | Himachal Pradesh | Snow leopard | **Most recent UNESCO** — she saw the leopard |
+| 18 | **Great Rann of Kutch** | 2008 | ✗ | Gujarat | Indian wild ass | **Largest (12,454 km²)** |
 
-| # | Name | Domestic | UNESCO | Location | Key Fauna | Tag |
-|---|------|----------|--------|----------|-----------|-----|
-| 1 | Nilgiri | 1986 | 2000 | TN, Kerala, Karnataka | Nilgiri tahr, lion-tailed macaque | **First BR (India)** |
-| 2 | Nanda Devi | 1988 | 2004 | Uttarakhand | Snow leopard, Himalayan black bear | Western Himalayas |
-| 3 | Nokrek | 1988 | 2009 | Meghalaya | Red panda | **Smallest (820 km²)** |
-| 4 | Gulf of Mannar | 1989 | 2001 | Tamil Nadu | Dugong | Corals, 21 islands |
-| 5 | Sundarbans | 1989 | 2001 | West Bengal | Royal Bengal tiger | Largest delta |
-| 6 | Manas | 1989 | ✗ | Assam | Pygmy hog, golden langur | **Also WH Site** |
-| 7 | Great Nicobar | 1989 | 2013 | A&N Islands | Saltwater crocodile | Southernmost |
-| 8 | Dibru-Saikhowa | 1997 | ✗ | Assam | White-winged wood duck | Brahmaputra |
-| 9 | Dihang-Dibang | 1998 | ✗ | Arunachal Pradesh | Mishmi takin, musk deer | Eastern Himalayas |
-| 10 | Simlipal | 1994 | 2009 | Odisha | Gaur, tiger, elephant | Also Tiger Reserve |
-| 11 | Pachmarhi | 1999 | 2009 | Madhya Pradesh | Giant squirrel, flying squirrel | Semi-arid |
-| 12 | Khangchendzonga | 2000 | 2018 | Sikkim | Snow leopard, red panda | 3rd highest peak |
-| 13 | Agasthyamalai | 2001 | 2016 | Kerala, TN | Nilgiri tahr | Sage Agastya |
-| 14 | Achanakmar-Amarkantak | 2005 | 2012 | MP, Chhattisgarh | Four-horned antelope, dhole | Maikal Hills |
-| 15 | Cold Desert | 2009 | **2025** | Himachal Pradesh | Snow leopard | **Most recent UNESCO** |
-| 16 | Panna | 2011 | 2020 | Madhya Pradesh | Tiger, chinkara, sloth bear | Moist deciduous |
-| 17 | Great Rann of Kutch | 2008 | ✗ | Gujarat | Indian wild ass | **Largest (12,454 km²)** |
-| 18 | Seshachalam Hills | 2010 | ✗ | Andhra Pradesh | Slender loris | Eastern Ghats |
-
-### The 5 Non-UNESCO Reserves
-
-**Mnemonic: "My Dear Dog Got Sick"**
+### 5 Non-UNESCO — "My Dear Dog Got Sick"
 
 | Letter | Reserve | State | Year | Area |
 |--------|---------|-------|------|------|
@@ -333,12 +347,16 @@ And on the inside cover, in his writing:
 | **G** | **G**reat Rann of Kutch | Gujarat | 2008 | 12,454 km² |
 | **S** | **S**eshachalam Hills | Andhra | 2010 | 4,755 km² |
 
-### Key Numbers
+### Key UPSC Numbers
 
 - **18** Biosphere Reserves in India
 - **13** in UNESCO's World Network
-- **5** not in UNESCO network
-- **First:** Nilgiri (1986)
+- **5** NOT in UNESCO network — My Dear Dog Got Sick
+- **First BR:** Nilgiri (1986, UNESCO 2000)
 - **Smallest:** Nokrek (820 km²)
 - **Largest:** Great Rann of Kutch (12,454 km²)
 - **Most Recent UNESCO Addition:** Cold Desert (2025)
+- **Also National Park + Tiger Reserve + WH Site but NOT UNESCO BR:** Manas (tricky!)
+- **Saltwater crocodile** — largest living reptile (Great Nicobar)
+- **Mishmi takin** — state animal of Arunachal (Dihang-Dibang)
+- **White-winged wood duck** — state bird of Assam (Dibru-Saikhowa)
